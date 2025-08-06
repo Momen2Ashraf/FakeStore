@@ -34,7 +34,7 @@ class DetailScreen(navController: NavController) {
         ConstraintLayout(
             Modifier.fillMaxSize()
         ) {
-            val (image,img, title, counter ,descriptionHeader, description, btn,price) = createRefs()
+            val (image,img, title, description, btn,price) = createRefs()
             LazyRow(
                 modifier = Modifier
                     .padding(top = 24.dp)
